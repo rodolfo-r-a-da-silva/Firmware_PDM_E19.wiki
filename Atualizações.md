@@ -1,6 +1,4 @@
-# Atualizações
-
-## Versão 0.9 OS
+# Versão 0.9 OS
 - Atualização de pacote da ST
 - Mais configurações no _header_ de "defines"
 - Inicialização:
@@ -23,20 +21,20 @@
   - Alterações no processamento de funções
   - Correções nas funções "Pulse" e "Blink"
 
-## Versão 0.8 OS
+# Versão 0.8 OS
 - Arquivo de "defines" para informações do hardware do módulo específico, basta alterá-los para usar o código em outro
 - Saídas:
   - Removida ataulização do buffer de envio de dados na Thread das saídas
 
-## Versão 0.7 OS
+# Versão 0.7 OS
 - Saídas:
   - Ativação separada entre saídas normais e saídas PWM
   - Uso de ponteiros para relação com estruturas dos fusíveis
 
-## Versão 0.6 OS
+# Versão 0.6 OS
 - _Firmware_ compilado e com correções de erros e _warnings_
 
-## Versão 0.5 OS
+# Versão 0.5 OS
 - Saídas:
   - Alterações no processamento da divisão entre saídas normais e PWM
 - PWM:
@@ -47,18 +45,18 @@
 - Leituras:
   - Correção nos pinos seletores dos canais analógicos
 
-## Versão 0.4 OS
+# Versão 0.4 OS
 - Processamento:
   - Adicionado processamento do Delay de funções e entradas
   - Aprimorado processamento dos fusíveis
   - Adicionados vários tipos de funções de processamento
 
-## Versão 0.3 OS
+# Versão 0.3 OS
 - Processamento:
   - Alterações nos canais internos
   - Entradas com Delay opcional para ativação
 
-## Versão 0.2 OS
+# Versão 0.2 OS
 - CAN:
   - Uso de Mutex para acesso ao buffer de dados internos
   - Uma Thread para cada mensagem ou frequência específica
@@ -66,7 +64,7 @@
   - Thread para processamento de dados lidos internamente e recebidos por CAN
   - _Cast_ com suporte a int8_t, uin8_t, int16_t e uint16_t
 
-## Versão 0.1 OS
+# Versão 0.1 OS
 - Migração do _bare metal_ para FreeRTOS
 - Incialização:
   - Uso de uma Thread para gerar os componentes necessários (Threads, Semaphores, Queues...)
@@ -85,7 +83,7 @@
   - Uso de timers virtuais para tempo
   - Opção de tentar fechar novamente
 
-## Versão 1.1
+# Versão 1.1
 - Última configuração utilizada no E19
 - Inicialização:
 - CAN:
@@ -100,7 +98,7 @@
   - Removida conversão de valores analógicos
 
 
-## Versão 1.0
+# Versão 1.0
 - Firmware portado para uso somente do STM32F446ZET6
 - Iniciaização:
   - Removido arquivos _source_ e _header_ exclusivos da EEPROM
@@ -117,18 +115,18 @@
 - Leituras:
   - Adicionado comparações para acionar os fusíveis de acordo com a corrente (não funcionando corretamente)
 
-## Versão 0.7
+# Versão 0.7
 - Atualizações dos pacotes da ST
 - Variáveis globais declaradas em um arquivo _souce_
 - PWM:
   - Processamento de condições recebe função separada
 
-## Versão 0.6
+# Versão 0.6
 - Inicialização:
   - ADC corrigido
   - Timers dos PWM iniciados somente se a saída estiver habilitada
 
-## Versão 0.5
+# Versão 0.5
 - Inicialização:
   - Primeira configuração por _firmware_ para testes
 - Entradas:
@@ -136,7 +134,7 @@
 - PWM:
   - Correção nos passos do controle do mapa
 
-## Versão 0.4
+# Versão 0.4
 - Inicialização:
   - Alocação dinâmica do buffer da EEPROM
   - Comentado carregamento e escrita de mapa de PWM
@@ -145,14 +143,14 @@
 - Leituras:
   - Reduzida a frequência do timer
 
-## Versão 0.3
+# Versão 0.3
 - CAN:
   - Correção no envio de mensagens
 - USB:
   - Uso de CRC para envio e recepção de configurações
   - Projeto de envio e recepção de configurações
 
-## Versão 0.2
+# Versão 0.2
 - Inicialização:
   - Projeto para inicialização dos parâmetros de funcionamento usando EEPROM (não finalizado)
 - CAN:
@@ -162,7 +160,7 @@
   - Projeto de recepção de configurações novas dos parãmetros de funcionamento
   - Projeto de envio de dados internos
 
-## Versão 0.1
+# Versão 0.1
 - CAN:
   - Chamada de envio de dados na função main
   - Configuração básica de recepção de dados
@@ -178,7 +176,7 @@
   - Alterado do Timer 4 para o 7
   - Conversão passada para macro
 
-## Versão 0.0
+# Versão 0.0
 - Projeto criado
 - Parâmetros:
   - Uso do STM32F446RET6
@@ -196,4 +194,4 @@
   - Interpolação por mapa matricial emplementado
   - Somente funciona por valores pré definidos de _duty cycle_ por enquanto (ativação igual das outras saídas)
 - Leituras:
-  - Leitura e conversão de sianais analógicos
+  - Leitura e conversão de sinais analógicos
